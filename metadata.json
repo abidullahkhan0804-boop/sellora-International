@@ -1,0 +1,6 @@
+{
+  "name": "SELLORA",
+  "description": "Enterprise commerce platform with marketing site, merchant analytics dashboard, theme marketplace, drag-and-drop store builder, customer storefront, and mobile merchant app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

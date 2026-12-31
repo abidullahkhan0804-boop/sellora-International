@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanso Home — Storefront</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7d410275b71a7fd1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-purple': '#6D28D9',
+        'dark-navy': '#111827',
+        'lavender-tint': '#F5F3FF',
+        'lavender-accent': '#EDE9FE',
+        'lavender-border': '#DDD6FE',
+        'light-primary': '#6D28D9',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDE9FE',
+        'light-on-primary-container': '#3F008D',
+        'light-secondary': '#4B5563',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3F4F6',
+        'light-on-secondary-container': '#111827',
+        'light-tertiary': '#6B3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBC8',
+        'light-on-tertiary-container': '#321300',
+        'light-background': '#F9FAFB',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F3F4F6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9FAFB',
+        'light-surface-container': '#F5F3FF',
+        'light-surface-container-high': '#EDE9FE',
+        'light-surface-container-highest': '#E5E7EB',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#F3F4F6',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111827',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#D3BBFF',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#D1FAE5',
+        'light-on-success-container': '#002114',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2F1500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#6D28D9',
+        'dark-on-primary-container': '#EDE9FE',
+        'dark-secondary': '#9CA3AF',
+        'dark-on-secondary': '#111827',
+        'dark-secondary-container': '#1F2937',
+        'dark-on-secondary-container': '#F3F4F6',
+        'dark-tertiary': '#FFB68B',
+        'dark-on-tertiary': '#522300',
+        'dark-tertiary-container': '#8F4200',
+        'dark-on-tertiary-container': '#FFC19E',
+        'dark-background': '#0B0F19',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#111827',
+        'dark-surface-dim': '#0B0F19',
+        'dark-surface-bright': '#1F2937',
+        'dark-surface-container-lowest': '#0B0F19',
+        'dark-surface-container-low': '#111827',
+        'dark-surface-container': '#1F2937',
+        'dark-surface-container-high': '#374151',
+        'dark-surface-container-highest': '#4B5563',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#1F2937',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#9CA3AF',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F9FAFB',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#6D28D9',
+        'dark-success': '#68DBA9',
+        'dark-on-success': '#003825',
+        'dark-success-container': '#005137',
+        'dark-on-success-container': '#85F8C4',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+        'mobile-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Announcement Bar -->
+  <div class="bg-dark-navy text-light-inverse-on-surface py-2 px-4 text-center">
+    <p class="font-label text-label-md" data-design-text-token="label-md">Complimentary carbon-neutral shipping on orders over $150</p>
+  </div>
+
+  <!-- Storefront Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg">
+      <nav aria-label="Storefront categories" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#objects" class="font-label text-label-lg text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">Objects</a>
+        <a href="#lighting" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-lg">Lighting</a>
+        <a href="#textiles" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-lg">Textiles</a>
+        <a href="#story" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-lg">Our story</a>
+      </nav>
+
+      <a href="#" class="font-headline text-headline-md tracking-tight text-light-on-surface" data-design-text-token="headline-md">KANSO HOME</a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="Search store" class="w-9 h-9 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </button>
+        <button type="button" aria-label="Customer account" class="w-9 h-9 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </button>
+        <button id="cart-btn" type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-light-surface-container text-light-on-primary-container font-label text-label-md hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-md">Cart (<span id="cart-count" class="tabular-nums">2</span>)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="relative border-b border-light-outline-variant">
+      <div class="relative h-[460px] w-full overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfG9rdGLFQabS3gtqouozJdfxfZrtQRHWJSE27iWwdjlmEkgPwwfs-kNED7F-a7988ifNGxZZ2yDbz31DM9VMYZvaLyu1d38b9GTRE99Bd5-QoN9uMyD0htM8_5rb3N0gyK5VwbP107HBvs6qmpGyUxh5LooePQDi8aBZVW1bEGx7RDDcoawaPxkMETSg0uPnPRa7cfnikExfMEVyGqZK_x_7GicKTEg1TQgmCCocRNIWZXp1S7nDr4g" alt="Kanso Home living room collection" class="w-full h-full object-cover" data-stitch-original-src="af84ec71ef39934c===../../images/hero_storefront.jpg">
+        <div class="absolute inset-0 bg-dark-navy/65 flex items-center">
+          <div class="max-w-7xl mx-auto px-gutter-lg w-full">
+            <div class="max-w-xl flex flex-col gap-gutter-md">
+              <span class="self-start px-3 py-1 rounded-full bg-light-surface text-light-on-surface font-label text-label-md" data-design-text-token="label-md">Winter Collection 2026</span>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+                Quiet objects for daily rituals.
+              </h1>
+              <p class="font-body text-body-lg text-light-on-primary max-w-prose" data-design-text-token="body-lg">
+                Handcrafted stoneware, solid white oak, and Belgian flax linen designed for enduring calm.
+              </p>
+              <div class="pt-1">
+                <a href="#objects" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95" data-design-text-token="label-lg">
+                  Explore collection
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section id="objects" class="py-16 bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Featured objects</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Small-batch pieces crafted in Kyoto and Antwerp</p>
+          </div>
+          <a href="#" class="font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">View all 24 items</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Product 1 -->
+          <article class="rounded-md border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col h-full">
+            <div class="h-64 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrT1YTTfxa2ETfMsmeUDhYzFJY0ZFdrWDEBU6ChTmPRWRJg3ULHgnm9HsL1XhF26x6XSEP_8aix0hB6PydGXVGRHx5i-TDtD-Cqh9-EWJ2QhvnfSs625Uol2A1LSMmProxdXVS8f_ntrcUP-Z9_WMLqKyTnbjFhfdhK8RxY3ccgyroWim-sBoO25EAX9DrQSSqG0Jq1D2jvnD_V9gtID9gB11ZIVKvAmD6gbepdFFQxNVE4HJCU9necnC_y6zs" alt="Kyoto Stoneware Vase" class="w-full h-full object-cover" data-stitch-original-src="d597256d16ed1ca9===../../images/product_ceramic_vase.jpg">
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kyoto Stoneware Vase</h3>
+                <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$68.00</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Matte mineral glaze · 22cm</p>
+              <button type="button" class="add-cart-btn mt-auto w-full py-2 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container hover:border-light-primary font-label text-label-md text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-md">
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="rounded-md border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col h-full">
+            <div class="h-64 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2PundnKBJcUydv8Xr9lS01fhdPNPYt9v7eLl85c2NmIE75KDxmKbY6e7n8SmAM3ogqqg50dY1PmGW6U-J--1MRVPKY3t6qZtHXniMAxvW5q9A4KdpgcOc0Y0Et4FA0SShtsI6rgyi3b3Tq5UHJN7MD_Cu95VemScG_Ff0iRi85cgONKIKxP6sXsbNpcrFPH5VaoNsaI3-31LG_JaOnzv8PJvTWk74asggHgLG5BkR7AyodhmmH70GxBwh" alt="Atelier Brass Lamp" class="w-full h-full object-cover" data-stitch-original-src="7234a036920de189===../../images/product_brass_lamp.jpg">
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Atelier Brass Lamp</h3>
+                <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$220.00</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Brushed brass · Warm dimmable LED</p>
+              <button type="button" class="add-cart-btn mt-auto w-full py-2 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container hover:border-light-primary font-label text-label-md text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-md">
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="rounded-md border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col h-full">
+            <div class="h-64 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZvZmjSUl5WEcvWyDjKMyzTcn-sRrAtBn0PoCDa12_oCvWVEV_gBDbjt5kcRunbppuQKti5gJzR1b2XzCFLmV9TJ0Q4dbpmO70asKM2fiGtWZ8u77Bi-COmsM3UQvNvQ9B4AqFkQlmdk-zZK1OdJdf4AoPhm6nO_LSWVxGHAqavtMH6_JUqamERkpGVvtt5kpz7cEXsFpAAD69-JqtCi0CtNW8TmXNMqN-WgIv5625Nscn6d0xwXOX8LH2VQ" alt="Oatmeal Linen Throw" class="w-full h-full object-cover" data-stitch-original-src="5accab9921f8630a===../../images/product_linen_throw.jpg">
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Oatmeal Linen Throw</h3>
+                <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$85.00</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">100% Belgian flax · Stonewashed</p>
+              <button type="button" class="add-cart-btn mt-auto w-full py-2 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container hover:border-light-primary font-label text-label-md text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-md">
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="rounded-md border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col h-full">
+            <div class="h-64 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsoHypwguo_VKqkLcZJkElLI6lIoSgbFIiQG6eGz1LJMGOGHbe7VMpoIqvEvwd11qnQpSEULzoG1cqOFBijLBHM8kQqy9nq7FrGRRF6qUYv9LCDEfCrGyHkFM_XmLqkwOBYQ3yibvgZSAdg0O4SwHBXMhLGSIh8cF2-M4MpQscibKfhaYOVYj37fFUFHtWS96T1fUK9mE3E0DcVP88Fm3KgelPlHq70NahCnXoAa8v-w1vCwBO5R9XDw" alt="White Oak Serving Tray" class="w-full h-full object-cover" data-stitch-original-src="51786dfc3f4b5743===../../images/product_oak_tray.jpg">
+            </div>
+            <div class="p-4 flex flex-col gap-2 flex-1">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">White Oak Serving Tray</h3>
+                <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$68.00</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Solid FSC white oak · Natural oil</p>
+              <button type="button" class="add-cart-btn mt-auto w-full py-2 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container hover:border-light-primary font-label text-label-md text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-md">
+                Add to cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-10">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">KANSO HOME</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Powered by SELLORA Commerce</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function() {
+      const countEl = document.getElementById('cart-count');
+      let count = 2;
+      document.querySelectorAll('.add-cart-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          count += 1;
+          countEl.textContent = String(count);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

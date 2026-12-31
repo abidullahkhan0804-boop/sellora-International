@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme Marketplace — SELLORA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7d410275b71a7fd1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-purple': '#6D28D9',
+        'dark-navy': '#111827',
+        'lavender-tint': '#F5F3FF',
+        'lavender-accent': '#EDE9FE',
+        'lavender-border': '#DDD6FE',
+        'light-primary': '#6D28D9',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDE9FE',
+        'light-on-primary-container': '#3F008D',
+        'light-secondary': '#4B5563',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3F4F6',
+        'light-on-secondary-container': '#111827',
+        'light-tertiary': '#6B3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBC8',
+        'light-on-tertiary-container': '#321300',
+        'light-background': '#F9FAFB',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F3F4F6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9FAFB',
+        'light-surface-container': '#F5F3FF',
+        'light-surface-container-high': '#EDE9FE',
+        'light-surface-container-highest': '#E5E7EB',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#F3F4F6',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111827',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#D3BBFF',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#D1FAE5',
+        'light-on-success-container': '#002114',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2F1500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#6D28D9',
+        'dark-on-primary-container': '#EDE9FE',
+        'dark-secondary': '#9CA3AF',
+        'dark-on-secondary': '#111827',
+        'dark-secondary-container': '#1F2937',
+        'dark-on-secondary-container': '#F3F4F6',
+        'dark-tertiary': '#FFB68B',
+        'dark-on-tertiary': '#522300',
+        'dark-tertiary-container': '#8F4200',
+        'dark-on-tertiary-container': '#FFC19E',
+        'dark-background': '#0B0F19',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#111827',
+        'dark-surface-dim': '#0B0F19',
+        'dark-surface-bright': '#1F2937',
+        'dark-surface-container-lowest': '#0B0F19',
+        'dark-surface-container-low': '#111827',
+        'dark-surface-container': '#1F2937',
+        'dark-surface-container-high': '#374151',
+        'dark-surface-container-highest': '#4B5563',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#1F2937',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#9CA3AF',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F9FAFB',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#6D28D9',
+        'dark-success': '#68DBA9',
+        'dark-on-success': '#003825',
+        'dark-success-container': '#005137',
+        'dark-on-success-container': '#85F8C4',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+        'mobile-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-screen bg-light-background text-light-on-surface font-body antialiased flex">
+
+  <!-- Collapsible Left Sidebar (Identical Shell) -->
+  <aside class="hidden md:flex min-h-screen w-60 shrink-0 bg-light-surface border-r border-light-outline-variant flex-col justify-between">
+    <div>
+      <div class="h-16 px-4 border-b border-light-outline-variant flex items-center justify-between gap-2">
+        <a href="#" class="flex items-center gap-2.5 overflow-hidden">
+          <span class="w-8 h-8 shrink-0 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">S</span>
+          <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap" data-design-text-token="title-md">SELLORA</span>
+        </a>
+        <button type="button" aria-label="Collapse sidebar" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dock_to_left</span>
+        </button>
+      </div>
+
+      <nav aria-label="Merchant admin" class="p-3 flex flex-col gap-1">
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">analytics</span>
+          <span data-design-text-token="label-lg">Dashboard</span>
+        </a>
+        <a href="#" class="flex items-center justify-between px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg">Orders</span>
+          </span>
+          <span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">18</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">inventory_2</span>
+          <span data-design-text-token="label-lg">Products</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">warehouse</span>
+          <span data-design-text-token="label-lg">Inventory</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">group</span>
+          <span data-design-text-token="label-lg">Customers</span>
+        </a>
+
+        <div class="my-2 border-t border-light-outline-variant"></div>
+
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">storefront</span>
+          <span data-design-text-token="label-lg">Store builder</span>
+        </a>
+        <a href="#" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded bg-light-surface-container text-light-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">palette</span>
+          <span data-design-text-token="label-lg">Themes</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg">Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-3 border-t border-light-outline-variant">
+      <div class="rounded-md bg-light-surface-container p-3 border border-lavender-border flex flex-col gap-1.5">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Enterprise Plan</span>
+          <span class="w-2 h-2 rounded-full bg-light-success"></span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">kanso-home.com</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 min-w-0 flex flex-col">
+    <!-- Top Utility Bar (Identical Shell) -->
+    <header class="sticky top-0 z-20 min-h-16 py-2 bg-light-surface border-b border-light-outline-variant px-gutter-lg flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="relative flex items-center w-full sm:max-w-md min-w-0 flex-1">
+        <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" aria-label="Global search" placeholder="Search orders, products, customers..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-low pl-9 pr-3 py-1.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:bg-light-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+      </div>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low font-label text-label-lg text-light-on-surface whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-light-success"></span>
+          <span data-design-text-token="label-lg">Kanso Home</span>
+          <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">unfold_more</span>
+        </button>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-primary"></span>
+        </button>
+
+        <button type="button" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low whitespace-nowrap">
+          <span class="w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md flex items-center justify-center" data-design-text-token="label-md">ML</span>
+          <span class="font-label text-label-lg text-light-on-surface hidden sm:inline" data-design-text-token="label-lg">Maya Lin</span>
+          <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">expand_more</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Marketplace Content -->
+    <main class="p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Theme marketplace</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">20 original storefront themes — 5 free and 15 premium enterprise editions</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="px-3 py-1.5 rounded-full bg-light-surface-container border border-lavender-border font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">
+            Active: Atelier Home
+          </span>
+        </div>
+      </div>
+
+      <!-- Category & Pricing Filter Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-2 border-b border-light-outline-variant">
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Theme categories">
+          <button type="button" data-filter="all" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">All (20)</button>
+          <button type="button" data-filter="home" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md">Home &amp; Living</button>
+          <button type="button" data-filter="fashion" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md">Fashion</button>
+          <button type="button" data-filter="electronics" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md">Electronics</button>
+          <button type="button" data-filter="beauty" class="cat-btn px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md">Beauty</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Price:</span>
+          <select aria-label="Filter by price" class="rounded border border-light-outline-variant bg-light-surface px-3 py-1.5 font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option>All themes (20)</option>
+            <option>Free (5)</option>
+            <option>Premium (15)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Theme Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Theme 1: Installed Active Theme -->
+        <article data-category="home" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="theme-card rounded-md bg-light-surface border-2 border-light-primary overflow-hidden shadow-sm flex flex-col h-full">
+          <div class="relative h-48 bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfG9rdGLFQabS3gtqouozJdfxfZrtQRHWJSE27iWwdjlmEkgPwwfs-kNED7F-a7988ifNGxZZ2yDbz31DM9VMYZvaLyu1d38b9GTRE99Bd5-QoN9uMyD0htM8_5rb3N0gyK5VwbP107HBvs6qmpGyUxh5LooePQDi8aBZVW1bEGx7RDDcoawaPxkMETSg0uPnPRa7cfnikExfMEVyGqZK_x_7GicKTEg1TQgmCCocRNIWZXp1S7nDr4g" alt="Atelier Home theme preview" class="w-full h-full object-cover" data-stitch-original-src="af84ec71ef39934c===../../images/hero_storefront.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-light-surface-container border border-lavender-border text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Installed</span>
+          </div>
+          <div class="p-5 flex flex-col gap-gutter-sm flex-1">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Atelier Home</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Home &amp; Living · Editorial</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Free</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Warm architectural grid with lookbook drawers and fast collection filtering.</p>
+            <footer class="pt-3 mt-auto flex items-center gap-gutter-sm">
+              <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95" data-design-text-token="label-md">Customize</button>
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Live preview</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Theme 2: Fashion Premium -->
+        <article data-category="fashion" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="theme-card rounded-md bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm flex flex-col h-full">
+          <div class="relative h-48 bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV5QHkr3KgjpW4M-o5zW7blvwe7PTpyPAdMFDS5MZFtjtsyiJXR_f_DnrwtPnIcwqRk9sh4zh9yrhpJghyVB8Od-JbPckgFRiXkSkmHt-5GZxmo6ifbke1D8yvegP_6tB0TwhwijNjl_LxFfCA9BqowoKtIVCraKFcXRiWy9G4BZPeT1VfPDUrsp12_X34BuXrLhjbwhTqUJRgYXVV_bbnbqtqx3cWhDvubT7jTsJKLmucy1j5Zxt1HJp8dfQ" alt="Verve Runway theme preview" class="w-full h-full object-cover" data-stitch-original-src="d1430b265c88385d===../../images/theme_fashion_thumb.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Premium</span>
+          </div>
+          <div class="p-5 flex flex-col gap-gutter-sm flex-1">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Verve Runway</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Fashion &amp; Apparel</p>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$240</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">High-fashion campaign hero, size-matrix quick-add, and editorial storytelling.</p>
+            <footer class="pt-3 mt-auto flex items-center gap-gutter-sm">
+              <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95" data-design-text-token="label-md">Install theme</button>
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Live preview</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Theme 3: Electronics Premium -->
+        <article data-category="electronics" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="theme-card rounded-md bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm flex flex-col h-full">
+          <div class="relative h-48 bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwM_cpR0HpBZtkIWQyF3xBtTr56EbxKgnywXFEQHuzCfe9QDats-D9TKGFBOVPmxHl7e9D9dRwLowC8Ne-nrbQnjpvAQjWm3XZ4eigr-lOhNNKYoMKjrWAAnTyTetcQ_mLHG-EDsHna2kT1SiCycKtrKrjVWtaYjRqNUE096_38geWqgJu4cJSkRHtx0fcbU02KbInt8s4VKqkBMvAeAkkhldGGgEY0yeB5TIbvfRr8GZUb6Ls1KbCvfulKNuX89g" alt="monolith Audio theme preview" class="w-full h-full object-cover" data-stitch-original-src="eb097cb2734a9587===../../images/theme_electronics_thumb.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Premium</span>
+          </div>
+          <div class="p-5 flex flex-col gap-gutter-sm flex-1">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Monolith Tech</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Electronics &amp; Audio</p>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$280</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Spec comparison tables, hardware configurator blocks, and instant search.</p>
+            <footer class="pt-3 mt-auto flex items-center gap-gutter-sm">
+              <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95" data-design-text-token="label-md">Install theme</button>
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Live preview</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Theme 4: Beauty Premium -->
+        <article data-category="beauty" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="theme-card rounded-md bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm flex flex-col h-full">
+          <div class="relative h-48 bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPPqwOWZz-5Sa48auoCC4W8axzcVogwJILDM8fjIgDQMFKmjwxxUZ1bDoM5tu53bicjV3Q2d4u94_aVwULO_t5s7vKHMn-g8QNqtj8OFmmIBYH6JzRbbM7Ea1y0Z4N6g6xEiWFf4JZ6P3Lr87bcrNZP0nLbPEUPqGNvZNePXtjlMWDQS6RgFG5seomPKZv9pZaPTqtceBYwV7pW_9MM0tii5-hjEMmxtIJp1CpVzd7Y76O3Sa1zJsRe_5Rig" alt="Botanica Skin theme preview" class="w-full h-full object-cover" data-stitch-original-src="733da96b0ebda311===../../images/theme_beauty_thumb.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Premium</span>
+          </div>
+          <div class="p-5 flex flex-col gap-gutter-sm flex-1">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Botanica Pure</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Beauty &amp; Wellness</p>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$190</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ingredient accordion tabs, subscription bundles, and shade swatches.</p>
+            <footer class="pt-3 mt-auto flex items-center gap-gutter-sm">
+              <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95" data-design-text-token="label-md">Install theme</button>
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Live preview</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Theme 5: Home Free -->
+        <article data-category="home" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="theme-card rounded-md bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm flex flex-col h-full">
+          <div class="relative h-48 bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrT1YTTfxa2ETfMsmeUDhYzFJY0ZFdrWDEBU6ChTmPRWRJg3ULHgnm9HsL1XhF26x6XSEP_8aix0hB6PydGXVGRHx5i-TDtD-Cqh9-EWJ2QhvnfSs625Uol2A1LSMmProxdXVS8f_ntrcUP-Z9_WMLqKyTnbjFhfdhK8RxY3ccgyroWim-sBoO25EAX9DrQSSqG0Jq1D2jvnD_V9gtID9gB11ZIVKvAmD6gbepdFFQxNVE4HJCU9necnC_y6zs" alt="Nordic Craft theme preview" class="w-full h-full object-cover" data-stitch-original-src="d597256d16ed1ca9===../../images/product_ceramic_vase.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Free</span>
+          </div>
+          <div class="p-5 flex flex-col gap-gutter-sm flex-1">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Nordic Craft</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Home &amp; Ceramics</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Free</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Minimalist catalog layout built for artisanal makers and small studios.</p>
+            <footer class="pt-3 mt-auto flex items-center gap-gutter-sm">
+              <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95" data-design-text-token="label-md">Install theme</button>
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Live preview</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Theme 6: Fashion Free -->
+        <article data-category="fashion" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="theme-card rounded-md bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm flex flex-col h-full">
+          <div class="relative h-48 bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZvZmjSUl5WEcvWyDjKMyzTcn-sRrAtBn0PoCDa12_oCvWVEV_gBDbjt5kcRunbppuQKti5gJzR1b2XzCFLmV9TJ0Q4dbpmO70asKM2fiGtWZ8u77Bi-COmsM3UQvNvQ9B4AqFkQlmdk-zZK1OdJdf4AoPhm6nO_LSWVxGHAqavtMH6_JUqamERkpGVvtt5kpz7cEXsFpAAD69-JqtCi0CtNW8TmXNMqN-WgIv5625Nscn6d0xwXOX8LH2VQ" alt="Studio Essentials theme preview" class="w-full h-full object-cover" data-stitch-original-src="5accab9921f8630a===../../images/product_linen_throw.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Free</span>
+          </div>
+          <div class="p-5 flex flex-col gap-gutter-sm flex-1">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Studio Essentials</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Apparel &amp; Textiles</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Free</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Clean 4-column product grid with sticky filters and fast slide-out cart.</p>
+            <footer class="pt-3 mt-auto flex items-center gap-gutter-sm">
+              <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95" data-design-text-token="label-md">Install theme</button>
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">Live preview</button>
+            </footer>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function() {
+      const catBtns = document.querySelectorAll('.cat-btn');
+      const cards = document.querySelectorAll('.theme-card');
+      catBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const filter = btn.getAttribute('data-filter');
+          catBtns.forEach(function(b) {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          });
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          btn.classList.remove('bg-light-surface', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          cards.forEach(function(card) {
+            const match = filter === 'all' || card.getAttribute('data-category') === filter;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
